@@ -7,7 +7,7 @@ ARG ALPINE_VERSION=3.25
 # Defined default version for Protoc and Plugins
 # https://github.com/protocolbuffers/protobuf
 # renovate: datasource=github-releases depName=protoc packageName=protocolbuffers/protobuf
-ARG PROTOC_VERSION=v36.2
+ARG PROTOC_VERSION=v37.0
 # https://pkg.go.dev/google.golang.org/protobuf/cmd/protoc-gen-go?tab=versions
 # renovate: datasource=go depName=protoc-gen-go packageName=google.golang.org/protobuf/cmd/protoc-gen-go
 ARG PROTOC_GEN_GO_VERSION=1.36.12
